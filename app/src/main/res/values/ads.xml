@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ALL YOUR AdMob IDs LIVE IN THIS ONE FILE.
+
+  Right now these are Google's official TEST ids. They show "Test Ad" labels
+  and earn NOTHING. After you create your AdMob account, replace every value
+  below with your own id from admob.google.com and rebuild.
+
+  Never tap your own real ads. Use test ids while testing.
+-->
+<resources>
+    <!-- App id (looks like ca-app-pub-1234567890123456~1234567890) -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+
+    <!-- Ad unit ids (look like ca-app-pub-1234567890123456/1234567890) -->
+    <string name="ad_banner" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="ad_interstitial" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="ad_rewarded_interstitial" translatable="false">ca-app-pub-3940256099942544/5354046379</string>
+    <string name="ad_app_open" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+    <string name="ad_native" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+</resources>

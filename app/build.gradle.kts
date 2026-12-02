@@ -5,19 +5,22 @@ plugins {
 
 android {
     namespace = "com.example.ioslock"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.ioslock"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
+            // Signed with the debug key so the APK installs on any phone.
+            // For Google Play you will need your own release key later.
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
 
@@ -29,4 +32,8 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+}
+
+dependencies {
+    implementation("com.google.android.gms:play-services-ads:24.7.0")
 }
